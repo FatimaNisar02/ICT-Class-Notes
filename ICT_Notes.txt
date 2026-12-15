@@ -1,7 +1,8 @@
 1. Cloud Computing: Cloud computing means using computers, storage and software over the internet instead of only on my own device.
-
+Example: Using Google Docs to write an assignment in the browser without installing any software.
 
 2. Version Control: Version control is a way of saving every change made to a file so I can see what changed and go back to an older version if needed.
-
+Example: Google Docs version history lets me see earlier versions of my document and restore one.
 
 3. Cloud Storage: Cloud storage means keeping my files on online servers so I can open them from any device with an internet connection.
+Example: Saving photos to Google Drive so I can open them on both my phone and laptop.
